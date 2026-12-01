@@ -60,7 +60,7 @@
   "veces": 2,
   "actividad": "Academias de inglés",
   "zonas": "Chamberí, Leganés",
-  "estado": "pendiente"
+  "estado": "añadido"
  },
  {
   "nombre": "ACADEMIA AVENIDA REINA SOFIA 32, S.L.",
@@ -197,7 +197,8 @@
   "veces": 1,
   "actividad": "Academias de inglés",
   "zonas": "Ciudad Lineal",
-  "estado": "pendiente"
+  "estado": "descartado",
+  "motivo": "Academia de preparación de exámenes para mayores de 12 años y adultos, sobre todo online"
  },
  {
   "nombre": "Cursos de Teatro El Almadén + de 25 Años de Emoción",
@@ -398,7 +399,7 @@
   "veces": 4,
   "actividad": "Academias de inglés",
   "zonas": "Arganzuela, Carabanchel",
-  "estado": "pendiente"
+  "estado": "añadido"
  },
  {
   "nombre": "Glow Up- Pole Studio Legazpi",
@@ -533,7 +534,7 @@
   "veces": 1,
   "actividad": "Academias de inglés",
   "zonas": "Tetuán",
-  "estado": "pendiente"
+  "estado": "añadido"
  },
  {
   "nombre": "Escuela Atlántida",
@@ -623,7 +624,7 @@
   "veces": 4,
   "actividad": "Otros idiomas",
   "zonas": "Boadilla del Monte",
-  "estado": "pendiente"
+  "estado": "añadido"
  },
  {
   "nombre": "ACADEMIAS ENTELEQUIA.Centro multidisciplinar de formación y conducta.",
@@ -1435,7 +1436,7 @@
   "veces": 1,
   "actividad": "Academias de inglés",
   "zonas": "Retiro",
-  "estado": "pendiente"
+  "estado": "añadido"
  },
  {
   "nombre": "Escuela del profesor Vigario 2",
