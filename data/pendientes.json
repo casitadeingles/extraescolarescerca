@@ -453,7 +453,8 @@
   "veces": 1,
   "actividad": "Arte, pintura y teatro",
   "zonas": "Ciudad Lineal",
-  "estado": "pendiente"
+  "estado": "descartado",
+  "motivo": "Taller de técnicas decorativas para adultos en Alcobendas"
  },
  {
   "nombre": "Online Speaking",
@@ -570,7 +571,8 @@
   "veces": 1,
   "actividad": "Academias de inglés",
   "zonas": "Getafe",
-  "estado": "pendiente"
+  "estado": "descartado",
+  "motivo": "Cursos de idiomas en el extranjero, no clases en Madrid"
  },
  {
   "nombre": "Fransdance",
@@ -579,7 +581,7 @@
   "veces": 2,
   "actividad": "Baile y danza",
   "zonas": "Fuencarral-El Pardo",
-  "estado": "pendiente"
+  "estado": "añadido"
  },
  {
   "nombre": "Academia Yo Bailo Laura Daganzo",
@@ -606,7 +608,7 @@
   "veces": 1,
   "actividad": "Academias de inglés",
   "zonas": "Leganés",
-  "estado": "pendiente"
+  "estado": "añadido"
  },
  {
   "nombre": "Noba Danza Studio",
@@ -651,7 +653,7 @@
   "veces": 3,
   "actividad": "Academias de inglés",
   "zonas": "Alcobendas",
-  "estado": "pendiente"
+  "estado": "añadido"
  },
  {
   "nombre": "Flow escuela de baile y pole dance EN MADRID",
@@ -714,7 +716,8 @@
   "veces": 1,
   "actividad": "Música",
   "zonas": "Salamanca",
-  "estado": "pendiente"
+  "estado": "descartado",
+  "motivo": "Ya está en el directorio como La Armonía de Vivir"
  },
  {
   "nombre": "MATRONATACION y CLASES NATACION INFANTIL LA BRUJULA",
@@ -994,7 +997,8 @@
   "veces": 1,
   "actividad": "Arte, pintura y teatro",
   "zonas": "Ciudad Lineal",
-  "estado": "pendiente"
+  "estado": "descartado",
+  "motivo": "Academia de pintura sin clases para niños en su web"
  },
  {
   "nombre": "Aprending Idiomas- Centro oficial de Cambridge",
@@ -1111,7 +1115,7 @@
   "veces": 2,
   "actividad": "Academias de inglés",
   "zonas": "Carabanchel",
-  "estado": "pendiente"
+  "estado": "añadido"
  },
  {
   "nombre": "Cursos TOEFL ® y TOEIC ®- Exam Madrid Academy",
@@ -1273,7 +1277,7 @@
   "veces": 2,
   "actividad": "Academias de inglés",
   "zonas": "Hortaleza, Retiro",
-  "estado": "pendiente"
+  "estado": "añadido"
  },
  {
   "nombre": "Academia Aula Tres Olivos",
@@ -1363,7 +1367,8 @@
   "veces": 1,
   "actividad": "Arte, pintura y teatro",
   "zonas": "Ciudad Lineal",
-  "estado": "pendiente"
+  "estado": "descartado",
+  "motivo": "Talleres y cumpleaños sin local ni web propia"
  },
  {
   "nombre": "Academia de música y canto | Preludio",
@@ -1372,7 +1377,7 @@
   "veces": 1,
   "actividad": "Música",
   "zonas": "Salamanca",
-  "estado": "pendiente"
+  "estado": "añadido"
  },
  {
   "nombre": "Kids&Us Villaverde Butarque",
@@ -1390,7 +1395,7 @@
   "veces": 1,
   "actividad": "Academias de inglés",
   "zonas": "Carabanchel",
-  "estado": "pendiente"
+  "estado": "añadido"
  },
  {
   "nombre": "Senior School Dance",
@@ -1544,7 +1549,8 @@
   "veces": 1,
   "actividad": "Academias de inglés",
   "zonas": "Salamanca",
-  "estado": "pendiente"
+  "estado": "descartado",
+  "motivo": "Academia de inglés solo online"
  },
  {
   "nombre": "La Corrala de La Danza",
