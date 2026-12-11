@@ -1097,7 +1097,7 @@
   "veces": 1,
   "actividad": "Baile y danza",
   "zonas": "Retiro",
-  "estado": "pendiente"
+  "estado": "añadido"
  },
  {
   "nombre": "Official Language School of San Sebastian de los Reyes",
@@ -1187,7 +1187,8 @@
   "veces": 1,
   "actividad": "Baile y danza",
   "zonas": "Chamartín",
-  "estado": "pendiente"
+  "estado": "descartado",
+  "motivo": "Su web no detalla clases infantiles (sobre todo baile, fitness y pilates para adultos); está en Hortaleza, no en Chamartín"
  },
  {
   "nombre": "Official Language School in Leganes",
@@ -1477,7 +1478,7 @@
   "veces": 1,
   "actividad": "Baile y danza",
   "zonas": "Chamberí",
-  "estado": "pendiente"
+  "estado": "añadido"
  },
  {
   "nombre": "Codenotch",
@@ -1522,7 +1523,8 @@
   "veces": 1,
   "actividad": "Arte, pintura y teatro",
   "zonas": "Moratalaz",
-  "estado": "pendiente"
+  "estado": "descartado",
+  "motivo": "Taller de oficios textiles orientado a mujeres adultas, sin oferta infantil en su web"
  },
  {
   "nombre": "Academia Balance Idiomas",
@@ -1776,7 +1778,7 @@
   "veces": 1,
   "actividad": "Baile y danza",
   "zonas": "Retiro",
-  "estado": "pendiente"
+  "estado": "añadido"
  },
  {
   "nombre": "NEUS AGUER ESCUELA DE CANTO",
@@ -2714,7 +2716,7 @@
   "veces": 1,
   "actividad": "Academias de inglés",
   "zonas": "Leganés",
-  "estado": "pendiente"
+  "estado": "añadido"
  },
  {
   "nombre": "Talking2u",
