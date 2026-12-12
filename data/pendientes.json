@@ -6,7 +6,7 @@
   "veces": 1,
   "actividad": "Apoyo escolar y clases particulares",
   "zonas": "Majadahonda",
-  "estado": "pendiente"
+  "estado": "añadido"
  },
  {
   "nombre": "Premiumdance Clases De Salsa y Bachata",
@@ -544,7 +544,8 @@
   "veces": 1,
   "actividad": "Apoyo escolar y clases particulares",
   "zonas": "Majadahonda",
-  "estado": "pendiente"
+  "estado": "descartado",
+  "motivo": "Su web oficial no carga (error de DNS)"
  },
  {
   "nombre": "EOI San Blas",
@@ -789,7 +790,7 @@
   "veces": 3,
   "actividad": "Academias de inglés",
   "zonas": "Alcobendas",
-  "estado": "pendiente"
+  "estado": "añadido"
  },
  {
   "nombre": "Chikis Park",
@@ -1043,7 +1044,8 @@
   "veces": 1,
   "actividad": "Apoyo escolar y clases particulares",
   "zonas": "Pozuelo de Alarcón",
-  "estado": "pendiente"
+  "estado": "descartado",
+  "motivo": "Su web da Av. de Europa 27 con CP 28023 (Aravaca) y no se pudo confirmar si es Pozuelo o Moncloa-Aravaca"
  },
  {
   "nombre": "Ciudad Jardín",
@@ -1151,7 +1153,8 @@
   "veces": 1,
   "actividad": "Otros idiomas",
   "zonas": "Getafe",
-  "estado": "pendiente"
+  "estado": "descartado",
+  "motivo": "Su web oficial no publica la dirección de la academia de Getafe"
  },
  {
   "nombre": "Escuela Superior de Canto de Madrid",
@@ -1269,7 +1272,8 @@
   "veces": 1,
   "actividad": "Otros idiomas",
   "zonas": "Boadilla del Monte",
-  "estado": "pendiente"
+  "estado": "descartado",
+  "motivo": "Su web solo ofrece cursos online"
  },
  {
   "nombre": "ENGLISH MEETING - Learning & Training - Las Tablas",
@@ -1706,7 +1710,8 @@
   "veces": 1,
   "actividad": "Apoyo escolar y clases particulares",
   "zonas": "Leganés",
-  "estado": "pendiente"
+  "estado": "descartado",
+  "motivo": "Formación sobre todo para adultos y desempleados"
  },
  {
   "nombre": "Gaby Soule Clases de Guitarra (Online)",
@@ -1949,7 +1954,7 @@
   "veces": 3,
   "actividad": "Academias de inglés",
   "zonas": "Getafe, Leganés",
-  "estado": "pendiente"
+  "estado": "añadido"
  },
  {
   "nombre": "Le français",
@@ -2093,7 +2098,7 @@
   "veces": 4,
   "actividad": "Academias de inglés",
   "zonas": "Chamberí, Getafe",
-  "estado": "pendiente"
+  "estado": "añadido"
  },
  {
   "nombre": "Academia Geymo - Centro de Estudios",
@@ -2327,7 +2332,8 @@
   "veces": 1,
   "actividad": "Baile y danza",
   "zonas": "Puente de Vallecas",
-  "estado": "pendiente"
+  "estado": "descartado",
+  "motivo": "Su web solo anuncia clases para adultos (bailes de salón, pilates, taichi)"
  },
  {
   "nombre": "Stephen - Profesor de inglés",
@@ -2436,7 +2442,8 @@
   "veces": 1,
   "actividad": "Academias de inglés",
   "zonas": "Usera",
-  "estado": "pendiente"
+  "estado": "descartado",
+  "motivo": "Sin web oficial"
  },
  {
   "nombre": "DateArte. Escuela taller de arte.",
@@ -2834,7 +2841,8 @@
   "veces": 1,
   "actividad": "Arte, pintura y teatro",
   "zonas": "Moratalaz",
-  "estado": "pendiente"
+  "estado": "descartado",
+  "motivo": "Su web no anuncia clases para niños"
  },
  {
   "nombre": "Madrid Sur Exams Centre, Centro de Examen Autorizado por Cambridge Assessment English",
@@ -3221,7 +3229,8 @@
   "veces": 1,
   "actividad": "Robótica y programación",
   "zonas": "Tres Cantos",
-  "estado": "pendiente"
+  "estado": "descartado",
+  "motivo": "Cursos para desempleados, no extraescolares infantiles"
  },
  {
   "nombre": "VIVA VIOLÍN",
