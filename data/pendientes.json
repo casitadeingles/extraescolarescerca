@@ -318,7 +318,8 @@
   "veces": 1,
   "actividad": "Deporte y natación",
   "zonas": "Ciudad Lineal",
-  "estado": "pendiente"
+  "estado": "descartado",
+  "motivo": "Empresa de servicios deportivos (campus y actividades en colegios); su web no da una sede con dirección."
  },
  {
   "nombre": "La Casita De Mon Petit Monde",
@@ -417,7 +418,8 @@
   "veces": 3,
   "actividad": "Arte, pintura y teatro",
   "zonas": "Chamberí, Salamanca, Tetuán",
-  "estado": "pendiente"
+  "estado": "descartado",
+  "motivo": "Su web solo ofrece clases de dibujo y pintura para adultos."
  },
  {
   "nombre": "Centro Deportivo Municipal Forus Barceló",
@@ -745,7 +747,7 @@
   "veces": 1,
   "actividad": "Música",
   "zonas": "Chamberí",
-  "estado": "pendiente"
+  "estado": "añadido"
  },
  {
   "nombre": "EducaChild Carabanchel",
