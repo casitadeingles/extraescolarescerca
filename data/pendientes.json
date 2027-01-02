@@ -141,7 +141,8 @@
   "veces": 2,
   "actividad": "Arte, pintura y teatro",
   "zonas": "Chamartín",
-  "estado": "pendiente"
+  "estado": "descartado",
+  "motivo": "Solo campamentos de verano en la naturaleza, sin sede de clases (descartado ya en el registro)."
  },
  {
   "nombre": "J.E. 2000 SA",
@@ -638,7 +639,8 @@
   "veces": 1,
   "actividad": "Academias de inglés",
   "zonas": "Leganés",
-  "estado": "pendiente"
+  "estado": "descartado",
+  "motivo": "Sin web oficial (solo fichas de directorios); no se pueden verificar los datos."
  },
  {
   "nombre": "Kids&Us - School of English",
@@ -810,7 +812,8 @@
   "veces": 2,
   "actividad": "Arte, pintura y teatro",
   "zonas": "Chamberí, Salamanca",
-  "estado": "pendiente"
+  "estado": "descartado",
+  "motivo": "Academia de dibujo y pintura para adultos y pruebas de acceso; su web no ofrece grupos infantiles."
  },
  {
   "nombre": "Academia de Pintura Presencial y Online DeCinti Villalón",
